@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "versionCode": 1212,
+  "versionName": "3.26.255",
+  "apkUrl": "https://github.com/renx4194-netizen/bigfish-control-releases/releases/download/255-1212/bigfish-control-3.26.255-1212.apk",
+  "apkUrlXl": "",
+  "sha256": "d9e23789edcf5ce151d47395a7124f62b2ef02b3fc20a3a92c2ccb4e3b09a697",
+  "size": 16347050,
+  "packageName": "com.qinl.car.pub",
+  "certificateSha256": "f9c9d7d8939a992a89c60f5be6e685ad5c0e8ade4974f81464b96d98c104bcae",
+  "changelog": "全部DEX、行程与地图脚本、原生库、小部件和原有资源保留\n未连接用户手机，未执行实车命令\nAndroid WebView隔离测试不等同于完整ARM包真机验收"
+}
